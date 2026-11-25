@@ -1,21 +1,45 @@
-MIT License
+CargaTermica — Licencia de uso
 
-Copyright (c) 2026 arielcuevasr
+Copyright (c) 2026 R-Eficiencia SpA. Todos los derechos reservados.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+CargaTermica es software propietario de R-Eficiencia SpA. Este documento
+no transfiere la propiedad del software ni de su código.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. USO PERMITIDO
+   Puedes descargar, instalar y usar CargaTermica en tus computadores, sin
+   costo, para fines personales, académicos o profesionales, incluidos los
+   cálculos y proyectos que hagas para tus clientes.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. NO ESTÁ PERMITIDO, sin autorización escrita de R-Eficiencia SpA:
+   a) Redistribuir, publicar, vender, arrendar o sublicenciar el software,
+      completo o en partes. Para compartirlo, comparte el enlace oficial de
+      descarga.
+   b) Modificar, descompilar, desensamblar o aplicar ingeniería inversa al
+      software, salvo en lo que la ley aplicable lo permita expresamente.
+   c) Quitar o alterar los avisos de autoría, marcas o logotipos.
+   d) Usar el nombre CargaTermica o R-Eficiencia para promocionar productos
+      o servicios propios.
+
+3. RESULTADOS Y RESPONSABILIDAD
+   CargaTermica es una herramienta de apoyo al cálculo. Los resultados
+   dependen de los datos que ingresa el usuario y deben ser revisados por
+   un profesional competente antes de usarse para diseñar, seleccionar o
+   comprar equipos. La responsabilidad por las decisiones técnicas y
+   comerciales es de quien usa el software.
+
+4. SIN GARANTÍA
+   El software se entrega «tal cual», sin garantías de ningún tipo,
+   expresas o implícitas, incluidas las de funcionamiento, exactitud o
+   idoneidad para un fin determinado. En la máxima medida que permita la
+   ley, R-Eficiencia SpA no responde por daños directos o indirectos,
+   pérdidas de datos, lucro cesante ni costos derivados del uso o de la
+   imposibilidad de usar el software.
+
+5. TÉRMINO
+   Este permiso termina automáticamente si incumples estas condiciones.
+   En ese caso debes dejar de usar el software y eliminar tus copias.
+
+6. LEY APLICABLE
+   Esta licencia se rige por las leyes de la República de Chile.
+
+Contacto: www.reficiencia.cl
